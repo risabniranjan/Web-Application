@@ -1,0 +1,12 @@
+header {
+    text-align: center;
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav {
+    margin: 10px;
+    word-spacing: 50px;
+}
